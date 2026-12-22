@@ -16,6 +16,9 @@ NC.2. NC covers the work, any part, modifications, derivatives and derived
 artifacts, including data, weights, adapters, embeddings, vocabularies,
 benchmarks, training signals and traces. It does not extend source duties
 or cover independent works merely aggregated or interfacing with the work.
+Section NC does not apply to the license texts themselves in this
+repository, including this document. This exception does not extend
+to works licensed under those texts.
 Anyone may copy this license verbatim for notice or review.
 
 NC.3. Excluded Parties receive no rights in covered material. Text and data
