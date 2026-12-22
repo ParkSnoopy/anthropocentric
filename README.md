@@ -26,6 +26,7 @@ Lean checks the formal rules, not whether they capture every legal interpretatio
 "**US**" created [MIT-NC](./non-anthrophic/MIT-NC/LICENSE) by editing the [MIT license](./licenses/MIT/LICENSE).  
 [MITNC](https://github.com/the-shop/mitnc) is a separate project and is not included here.  
 Read **from the input row to the target column** using the same numbers on both axes.  
+The blank diagonal omits same-license comparisons.
 For example, **1 → 9** (`MIT-NC` → `GPL-3.0-NC-only`) is **○**; **9 → 1** is **✕**.  
 Keep the MIT-NC license and notices with the combined work.  
 
@@ -33,22 +34,22 @@ Keep the MIT-NC license and notices with the combined work.
 
 | Input ↓ / Target → | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1. `MIT-NC` | ○ | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 2. `Apache-2.0-NC` | ○ | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 3. `BSD-3-Clause-NC` | ○ | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 4. `BSD-3-Clause-NC-Clear` | — | — | — | ○ | — | — | — | — | — | — | — | — | — | — | — | — |
-| 5. `BSD-3-Clause-NC-LBNL` | — | — | — | — | ○ | — | — | — | — | — | — | — | — | — | — | — |
-| 6. `BSD-3-Clause-NC-Open-MPI` | ○ | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 7. `WTFPL-NC` | ○ | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 8. `WTFNMFPL-NC` | — | — | — | — | — | — | — | ○ | — | — | — | — | — | — | — | — |
-| 9. `GPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ✕ | △ | △ | ✕ | ✕ | ✕ | ✕ |
-| 10. `GPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ○ | △ | △ | ✕ | ✕ | ✕ | ✕ |
-| 11. `AGPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | △ | △ | ○ | ✕ | △ | △ | ✕ | ✕ |
-| 12. `AGPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | △ | △ | ○ | ○ | △ | △ | ✕ | ✕ |
-| 13. `LGPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ✕ | △ | △ | ○ | ✕ | ✕ | ✕ |
-| 14. `LGPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ○ | △ | △ | ○ | ○ | ✕ | ✕ |
-| 15. `MPL-2.0-NC` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
-| 16. `MPL-2.0-NC-no-copyleft-exception` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ✕ | ✕ | ✕ | ✕ | ✕ | ✕ | ✕ | ○ |
+| 1. `MIT-NC` |   | ○ | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
+| 2. `Apache-2.0-NC` | ○ |   | ○ | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
+| 3. `BSD-3-Clause-NC` | ○ | ○ |   | — | — | ○ | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
+| 4. `BSD-3-Clause-NC-Clear` | — | — | — |   | — | — | — | — | — | — | — | — | — | — | — | — |
+| 5. `BSD-3-Clause-NC-LBNL` | — | — | — | — |   | — | — | — | — | — | — | — | — | — | — | — |
+| 6. `BSD-3-Clause-NC-Open-MPI` | ○ | ○ | ○ | — | — |   | ○ | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
+| 7. `WTFPL-NC` | ○ | ○ | ○ | — | — | ○ |   | — | ○ | ○ | ○ | ○ | ○ | ○ | ○ | ○ |
+| 8. `WTFNMFPL-NC` | — | — | — | — | — | — | — |   | — | — | — | — | — | — | — | — |
+| 9. `GPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — |   | ✕ | △ | △ | ✕ | ✕ | ✕ | ✕ |
+| 10. `GPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ |   | △ | △ | ✕ | ✕ | ✕ | ✕ |
+| 11. `AGPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | △ | △ |   | ✕ | △ | △ | ✕ | ✕ |
+| 12. `AGPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | △ | △ | ○ |   | △ | △ | ✕ | ✕ |
+| 13. `LGPL-3.0-NC-only` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ✕ | △ | △ |   | ✕ | ✕ | ✕ |
+| 14. `LGPL-3.0-NC-or-later` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ○ | △ | △ | ○ |   | ✕ | ✕ |
+| 15. `MPL-2.0-NC` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ○ | ○ | ○ | ○ | ○ | ○ |   | ○ |
+| 16. `MPL-2.0-NC-no-copyleft-exception` | ✕ | ✕ | ✕ | — | — | ✕ | ✕ | — | ✕ | ✕ | ✕ | ✕ | ✕ | ✕ | ✕ |   |
 
 These are project estimates, not OSADL ratings of the NC drafts.  
 For distinct drafts with the same NC section, the checker uses the exact base IDs, including version and exception suffixes.  

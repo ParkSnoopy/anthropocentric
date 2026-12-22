@@ -173,7 +173,7 @@ def anchors : List (String × String) := [
   ("BSD-3-Clause-NC-Open-MPI", "provide no reassurances"),
   ("MPL-2.0-NC", "You may additionally distribute"),
   ("MPL-2.0-NC-no-copyleft-exception", "You may not relicense Covered Software"),
-  ("WTFPL-NC", "Subject to Section NC, DO WHAT"),
+  ("WTFPL-NC", "You just DO WHAT THE FUCK YOU WANT TO."),
   ("WTFNMFPL-NC", "Do not hold the author(s)")]
 
 def verify : IO Unit := do
@@ -186,6 +186,12 @@ def verify : IO Unit := do
     let ref := if name == "Apache-2.0-NC" then "Contribution-Patent-2.0-NC" else name
     let [header, rest] := text.splitOn "NC. No Claude." | throw <| IO.userError name
     let [terms, body] := rest.splitOn "remaining enforceable terms are unaffected." | throw <| IO.userError name
+    if name == "WTFPL-NC" || name == "WTFNMFPL-NC" then
+      let base ← IO.FS.readFile s!"licenses/{name.replace "-NC" ""}/LICENSE"
+      let title := (base.splitOn "\n").headD ""
+      let expected := (base.replace title (title ++ " NC")).replace "Version " "Base: Version "
+      unless header.startsWith (title ++ " NC\n") && expected == title ++ " NC" ++ (body.drop 1).toString do
+        throw <| IO.userError s!"{name}: title or base wording changed"
     if common.isEmpty then common := terms
     unless header.contains s!"\nSPDX-License-Identifier: LicenseRef-{ref}\n" && terms == common &&
         terms.contains "even indirectly, locally" && terms.contains "within 30 days" &&

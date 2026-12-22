@@ -26,7 +26,6 @@ The drafts prohibit processing covered material through Claude, even for private
 
 The shorter revision replaces lists of tools, intermediaries and processing methods with broader categories.  
 For example, NC.3 now covers an IDE that routes a request to Claude through the words “even indirectly” rather than naming IDEs and API routers.  
-The family-specific text is unchanged from the previous draft.  
 
 ## Differences by family
 
@@ -39,7 +38,7 @@ The family-specific text is unchanged from the previous draft.
 | `Apache-2.0-NC` | Differs from Apache License 2.0. The new title is Contribution and Patent NC 2.0; use `LicenseRef-Contribution-Patent-2.0-NC`. |
 | `BSD-3-Clause-NC*` | Three-clause, Clear, LBNL and Open MPI variants. The LBNL template does not claim the Regents own your work. The base text credits the Regents of the University of California through Lawrence Berkeley National Laboratory, 2003. |
 | `MPL-2.0-NC*` | File-level editions. Only the regular edition permits the specified NC secondary licenses, subject to §3.3 and Exhibit B. |
-| `WTFPL-NC`, `WTFNMFPL-NC` | Renamed informal grants, both subject to NC; the latter retains the liability condition. |
+| `WTFPL-NC`, `WTFNMFPL-NC` | Both retain the original terms under Section NC. The titles append `NC`. The dates and versions identify the base texts. |
 
 The reciprocal drafts omit the upstream preambles and application instructions.
 `only` fixes the edition; `or-later` requires written designation by the
