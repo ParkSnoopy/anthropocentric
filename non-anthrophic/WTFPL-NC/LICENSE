@@ -1,0 +1,50 @@
+Do What You Want NC
+SPDX-License-Identifier: LicenseRef-WTFPL-NC
+
+NC. No Claude. This nonremovable section prevails over conflicting terms,
+including later versions, exceptions, patent grants and reinstatement.
+
+NC.1. Excluded Parties are Anthropic, PBC, its successors, assigns and
+entities controlling, controlled by or under common control with them
+(collectively the Group; control means direct or indirect management or policy
+power or a voting majority); ventures they form, direct or materially fund; and
+anyone acting for them or their direct or indirect benefit, doing work they
+commission, fund or earmark, or developing, hosting, operating or distributing
+their services or models, only for those activities.
+
+NC.2. NC covers the work, any part, modifications, derivatives and derived
+artifacts, including data, weights, adapters, embeddings, vocabularies,
+benchmarks, training signals and traces. It does not extend source duties
+or cover independent works merely aggregated or interfacing with the work.
+Anyone may copy this license verbatim for notice or review.
+
+NC.3. Excluded Parties receive no rights in covered material. Text and data
+mining rights are reserved against them under EU Directive 2019/790 Art. 4(3)
+where applicable. No one may submit, store or process covered material using
+Claude or any system the Group develops, owns, operates, controls or licenses
+out, even indirectly, locally, for private use or without retention or training.
+
+NC.4. Do not directly or indirectly transfer, sell, sublicense, bundle for or
+knowingly supply covered material to Excluded Parties, or knowingly perform, arrange
+or facilitate processing that supplies them results or benefits them, even
+via metrics alone. Mere public posting is not targeted delivery.
+
+NC.5. Keep NC, copyright and permission notices and this identifier with
+copies or substantial portions. Bind every redistribution, sublicense,
+derivative and artifact to NC, using accompanying terms if necessary.
+Include this license on redistribution. Grants and source offers apply only
+to eligible (non-excluded) recipients. Do not distribute on conflicting terms.
+
+NC.6. NC breaches automatically terminate only the violator's rights. Eligible
+parties regain them by curing an unintentional breach before written notice
+or within 30 days of receipt; otherwise affected rights holders must consent
+in writing. No other cure rule applies to NC. Mandatory law, independent
+grants and the remaining enforceable terms are unaffected.
+
+Base license text: Copyright (C) 2004 Sam Hocevar <sam@hocevar.net>
+
+Everyone may copy and distribute this license document, including a
+modified version under a different name. Changing the document does not
+change the terms of a work already licensed under it.
+
+0. Subject to Section NC, DO WHAT THE FUCK YOU WANT TO.
